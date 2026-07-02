@@ -1,0 +1,11 @@
+interface:
+  display_name: "Meegle 修复"
+  short_description: "端到端修复 Meegle 缺陷"
+  default_prompt: "使用 $meegle-fix 读取 Meegle 问题，分析并修复目标项目缺陷，验证通过后等我确认再提交代码和更新 Meegle。"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "Meegle"
+      description: "Meegle MCP，用于读取问题、写入备注并更新状态"
+      transport: "streamable_http"
+      url: "https://project.larksuite.com/mcp_server/v1"
